@@ -6,7 +6,7 @@ sensitive to it (scissors), one is resistant (paper). They grow for a day, are c
 
 ![The same three strains after one simulated week: on a plate copied with its pattern kept, on a scrambled plate, and in a shaken flask](contrast.png)
 
-This is the code behind the blog post "The bacteria that play rock, paper, scissors".
+This is the code behind the blog post [The bacteria that play rock, paper, scissors](https://rpdanko.github.io/blog/rock-paper-scissors/).
 
 ## Run it
 
