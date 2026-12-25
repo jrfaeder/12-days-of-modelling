@@ -24,7 +24,7 @@ python run_plates.py flask      # the shaken flask
 python model.py                 # the simple game on a small grid, no bacteria
 ```
 
-You need Python 3.10 to 3.13; [ezgillespz](https://github.com/rpdanko/ezgillespz) brings numpy and numba with it. It is free for academic, non-commercial use (see its license). Tested with version 0.2.1. Each command prints the simulated numbers of cells beside
+You need Python 3.10 to 3.13; [ezgillespz](https://github.com/rpdanko/ezgillespz) brings numpy and numba with it. It has its own license (below). Tested with version 0.2.1. Each command prints the simulated numbers of cells beside
 the measured ones. One plate is about 1.3 billion simulated events: about two minutes on a busy desktop.
 `--reps 3` averages three plates, as in our figures (for the flask: `python run_plates.py flask --reps 3 --seed 411`).
 
@@ -46,3 +46,14 @@ One simulated individual stands for about 900 cells. The model runs on the CPU.
 
 The simple game is adapted from T. Reichenbach, M. Mobilia and E. Frey, Nature 448, 1046-1049 (2007).
 The code and text were made with the help of Claude, an AI model by Anthropic.
+
+## License
+
+The files in this repository are under the MIT license (see `LICENSE`). The counts in `kerr2002.json` are measurements by Kerr and
+colleagues: please cite their paper if you use them.
+
+This does not cover ezgillespz, which is not included here and which the scripts need to run. Its University of Pittsburgh license allows
+non-commercial research and teaching at not-for-profit educational institutions; for anything else, ask the University. Please cite it as:
+
+Danko R, Kutuva A, Faeder JR. ezgillespz: exact stochastic simulation of BioNetGen models on GPUs and CPUs.
+https://github.com/rpdanko/ezgillespz ©2026, University of Pittsburgh.
