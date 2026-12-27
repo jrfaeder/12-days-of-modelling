@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The live colony</title>
+<link rel="stylesheet" href="colony.css">
+<style>body{margin:0;background:#080c14;color:#f2f4f8;font-family:"Segoe UI",system-ui,sans-serif}main{max-width:1040px;margin:0 auto}h1{padding:28px clamp(16px,3vw,36px) 0;margin:0;font-size:clamp(28px,4.5vw,46px);line-height:1.1}</style></head>
+<body><main><h1>The color of luck</h1><div id="colony"></div></main>
+<script src="colony.js"></script>
+<script>
+/* demo.html?seed=5 repeats a session; without it, the seed is random. */
+var s = new URLSearchParams(location.search).get("seed");
+window.colony = LuckColony.mount(document.getElementById("colony"), s ? { auto: true, seed: Number(s) } : { auto: true });
+</script></body></html>
