@@ -7,6 +7,7 @@ One small model a day, each about a question where chance matters. Every folder 
 | 1 | [The bacteria that play rock, paper, scissors](https://rpdanko.github.io/blog/rock-paper-scissors/) | [01-rock-paper-scissors](01-rock-paper-scissors) |
 | 2 | [One sick traveler, a thousand futures](https://rpdanko.github.io/blog/one-sick-traveler/) | [02-measles-outbreaks](02-measles-outbreaks) |
 | 3 | [The color of luck](https://rpdanko.github.io/blog/color-of-luck/) | [03-the-color-of-luck](03-the-color-of-luck) |
+| 4 | [Unlucky twice](https://rpdanko.github.io/blog/unlucky-twice/) | [04-unlucky-twice](04-unlucky-twice) |
 
 More posts: [rpdanko.github.io/blog](https://rpdanko.github.io/blog/)
 
