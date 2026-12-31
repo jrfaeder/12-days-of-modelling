@@ -4,9 +4,9 @@ When a single T cell receptor (TCR) binds its target, it can set off a cluster o
 Whether a given receptor succeeds is partly a matter of chance. This is a rule-based model of that step, simulated exactly on a lattice
 with ezgillespz. For day 6 this page is the post as well as the code.
 
-[![Four snapshots of one simulation, centered on the T cell receptor, at 5, 15, 30 and 60 seconds. The largest cluster of phosphorylated LAT, in orange, holds 10, 11, 18 and 72 molecules.](lat_clusters.png)](lat_clusters.mp4)
+[![Four snapshots of one simulation, centered on the T cell receptor, at 5, 15, 30 and 60 seconds. The largest cluster of phosphorylated LAT, in orange, holds 10, 11, 18 and 72 molecules.](lat_clusters.png)](lat_clusters.mp4?raw=true)
 
-**[Watch the film](lat_clusters.mp4)** (22 seconds, with music). It shows one simulated minute around a TCR (cyan), which drifts across the
+**[Download the film](lat_clusters.mp4?raw=true)** (22 seconds, 5 MB, with music). It shows one simulated minute around a TCR (cyan), which drifts across the
 membrane. LAT is slate blue. Phosphorylated LAT is orange, and paler the larger its cluster. The plot follows the largest cluster in this
 run and 15 others. Four of the 16 reached 50 LAT within the minute, and the run shown is the one of those four whose peak size was closest
 to their median.
